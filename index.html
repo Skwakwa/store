@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoe store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <h1 id="brand" class="wordmark">&nbsp;</h1>
+  <p id="tagline"></p>
+</header>
+
+<div class="bar" role="search">
+  <input id="q" type="search" placeholder="Search shoes" aria-label="Search shoes">
+  <select id="size" aria-label="Filter by size"><option value="">All sizes</option></select>
+  <select id="brandFilter" aria-label="Filter by brand" hidden><option value="">All brands</option></select>
+  <select id="sort" aria-label="Sort">
+    <option value="new">Newest</option>
+    <option value="low">Price: low to high</option>
+    <option value="high">Price: high to low</option>
+  </select>
+</div>
+
+<main>
+  <p id="count" class="count" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden></p>
+</main>
+
+<footer><p id="note"></p></footer>
+<dialog id="dialog" aria-label="Shoe details"></dialog>
+<script src="assets/app.js"></script>
+</body>
+</html>
